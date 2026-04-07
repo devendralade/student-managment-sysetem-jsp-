@@ -3,6 +3,9 @@ package com.dev.dao;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.util.ArrayList;
+import java.util.List;
 
 import com.dev.model.Student;
 
@@ -39,6 +42,38 @@ public class StudentDao {
 			e.printStackTrace();
 		}
 		return status;
+	}
+	
+	
+	public static List<Student> getAllRecords(){
+		List<Student> stdList = new ArrayList<Student>();
+		
+		try {
+			Connection con = getConnection();
+			
+			PreparedStatement ps = con.prepareStatement("select * from student ");
+			
+			ResultSet rs = ps.executeQuery();
+			
+			while(rs.next()) {
+				Student s = new Student();
+				
+				
+				s.setId(rs.getInt("id"));
+				s.setName(rs.getString("name"));
+				s.setEmail(rs.getString("email"));
+				s.setGender(rs.getString("gender"));
+				s.setCountry(rs.getString("country"));
+				
+				stdList.add(s);
+				
+				
+			}
+		}catch (Exception e) {
+
+		e.printStackTrace();
+		}
+		return stdList;
 	}
 
 }
