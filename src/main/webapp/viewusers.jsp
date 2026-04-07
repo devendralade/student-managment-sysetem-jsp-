@@ -54,7 +54,7 @@ request.setAttribute("studentList", list);
 						<td>${s.gender}</td>
 						<td>${s.country}</td>
 
-						<td><a href="editStudent.jsp?id=${s.id}"
+						<td><a href="editForm.jsp?id=${s.id}"
 							class="btn btn-warning btn-sm">Edit</a> 
 							<a href="deleteStudent.jsp?id=${s.id}" class="btn btn-danger btn-sm"
 							onclick="return confirm('Are you sure you want to delete this record?');">
