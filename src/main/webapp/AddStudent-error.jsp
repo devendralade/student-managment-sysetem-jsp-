@@ -7,6 +7,8 @@
 <title>Insert title here</title>
 </head>
 <body>
+<h1 style="color:red">Error Ocuured !! </h1>
 
+<jsp:include page="StudentForm.html"></jsp:include>
 </body>
 </html>

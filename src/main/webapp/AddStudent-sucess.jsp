@@ -4,9 +4,11 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<title>Success Page</title>
 </head>
 <body>
+<h1 style="color:green">Record saved sucessfully...</h1>
 
+<jsp:include page="StudentForm.html"></jsp:include>
 </body>
 </html>
