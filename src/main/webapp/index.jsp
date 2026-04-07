@@ -16,7 +16,6 @@
 		<a href="StudentForm.html" class="border">AddStudent</a> <br>
 		<br> <a href="viewusers.jsp" class="border">View Student</a>
 
-
 	</div>
 
 
